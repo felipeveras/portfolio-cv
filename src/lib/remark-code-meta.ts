@@ -1,33 +1,31 @@
-type MarkdownNode = {
-  type?: string;
-  meta?: string;
-  data?: Record<string, unknown>;
-  children?: MarkdownNode[];
-};
-
-function visit(node: MarkdownNode, onVisit: (node: MarkdownNode) => void): void {
-  onVisit(node);
-
-  if (!Array.isArray(node.children)) {
-    return;
-  }
-
-  for (const child of node.children) {
-    visit(child, onVisit);
-  }
-}
-
 export function remarkCodeMeta() {
-  return (tree: MarkdownNode): void => {
-    visit(tree, (node) => {
-      if (node.type !== "code" || !node.meta) {
-        return;
-      }
+    return (tree: any) => {
+        const walk = (node: any) => {
+            if (!node || typeof node !== "object") return;
 
-      node.data = {
-        ...(node.data ?? {}),
-        meta: node.meta,
-      };
-    });
-  };
+            if (node.type === "code") {
+                const meta: string | undefined = node.meta;
+                if (meta) {
+                    node.data ||= {};
+                    node.data.hProperties ||= {};
+
+                    node.data.hProperties["data-meta"] = meta;
+
+                    const titleMatch = meta.match(/title="([^"]+)"/);
+                    if (titleMatch?.[1]) {
+                        node.data.hProperties["data-title"] = titleMatch[1];
+                    }
+                }
+            }
+
+            const children = node.children;
+            if (Array.isArray(children)) {
+                for (const child of children) walk(child);
+            }
+        };
+
+        walk(tree);
+    };
 }
+
+

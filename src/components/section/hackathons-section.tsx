@@ -37,9 +37,9 @@ export default function HackathonsSection() {
                     {hackathon.description}
                   </p>
                 )}
-                {hackathon.links && (hackathon.links as any[]).length > 0 && (
+                {hackathon.links && (hackathon.links as unknown as any[]).length > 0 && (
                   <div className="mt-1 flex flex-row flex-wrap items-start gap-2">
-                    {(hackathon.links as any[]).map((link, idx) => (
+                    {(hackathon.links as unknown as any[]).map((link, idx) => (
                       <Link
                         href={link.href}
                         key={idx}

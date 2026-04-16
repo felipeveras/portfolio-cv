@@ -196,6 +196,7 @@ export const DATA = {
       ],
       links: [],
       image: "",
+      images: [],
       video: "",
     },
   ],

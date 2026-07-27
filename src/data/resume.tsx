@@ -1,16 +1,9 @@
 import { Icons } from "@/components/icons";
 import { HomeIcon, NotebookIcon } from "lucide-react";
 import { ReactLight } from "@/components/ui/svgs/reactLight";
-import { NextjsIconDark } from "@/components/ui/svgs/nextjsIconDark";
 import { Typescript } from "@/components/ui/svgs/typescript";
-import { Nodejs } from "@/components/ui/svgs/nodejs";
 import { Python } from "@/components/ui/svgs/python";
-import { Golang } from "@/components/ui/svgs/golang";
 import { Postgresql } from "@/components/ui/svgs/postgresql";
-import { Docker } from "@/components/ui/svgs/docker";
-import { Kubernetes } from "@/components/ui/svgs/kubernetes";
-import { Java } from "@/components/ui/svgs/java";
-import { Csharp } from "@/components/ui/svgs/csharp";
 
 export const DATA = {
   name: "Felipe Godinho Veras",
@@ -19,9 +12,9 @@ export const DATA = {
   location: "Distrito Federal, Brasil",
   locationLink: "https://www.google.com/maps/place/Distrito+Federal",
   description:
-    "Analista de produtos apaixonado por IA, automação e sistemas SaaS.",
+    "Analista de produtos que transforma problemas operacionais em produtos digitais, automações e experiências mais simples.",
   summary:
-    "Analista de produtos com experiência em desenvolvimento e evolução de produtos digitais B2B, com forte atuação em **IA, automação e sistemas SaaS**. Experiência prática em **Product Discovery, definição de roadmap, priorização de backlog e integração de sistemas via APIs**.\n\nAtuação orientada a dados (**data-driven**) com foco em **melhoria de eficiência operacional, experiência do usuário (UX) e escalabilidade de produtos**. Experiência no desenvolvimento de soluções com **LLMs, RAG, chatbots e automações**.",
+    "Sou Analista de Produtos na Autotrac, trabalhando na evolução de produtos B2B para telemetria e gestão de frotas. Minha atuação combina **Product Discovery, priorização, roadmap, requisitos, UX e integração entre sistemas** para transformar necessidades de clientes e operação em entregas viáveis.\n\nTambém desenvolvo produtos próprios e soluções internas com **IA, LLMs, RAG, chatbots e automações**, conectando visão de produto, prototipação e execução técnica. Gosto de trabalhar com autonomia, metas claras e proximidade com as áreas que usam o produto no dia a dia.",
   avatarUrl: "/foto perfil.webp",
   skills: [
     { name: "Product Discovery", icon: null },
@@ -94,7 +87,7 @@ export const DATA = {
       start: "Junho 2023",
       end: "Atual",
       description:
-        "Atuação no desenvolvimento e evolução de produtos digitais voltados à telemetria e gestão de frotas. Definição e priorização de backlog com base em dados operacionais e necessidades de clientes. Participação ativa em Product Discovery, levantamento de requisitos e validação de soluções. Desenvolvimento de soluções com IA (LLMs, RAG, automação e chatbots).",
+        "Atuo no desenvolvimento e evolução de produtos digitais B2B para telemetria e gestão de frotas.\n\n- Defino e priorizo backlog a partir de necessidades de clientes, operação e dados disponíveis.\n- Conduzo discovery, levantamento de requisitos, especificação funcional e validação de soluções.\n- Estruturo roadmaps e acompanho releases com desenvolvimento, suporte, operação e pós-vendas.\n- Liderei entregas como o redesign do app Autotrac Motorista, a inclusão de dados de telemetria e a implementação de banco de horas.\n- Participei da implementação de registros AFD/AEJ, cobrindo entendimento da legislação, testes, homologação e acompanhamento inicial em clientes.\n- Desenvolvo soluções com LLMs, RAG, automação e chatbots, incluindo a migração de um chatbot interno para RAGFlow.",
     },
     {
       company: "Autotrac",
@@ -106,7 +99,7 @@ export const DATA = {
       start: "Dezembro 2021",
       end: "Maio 2023",
       description:
-        "Monitoramento e análise de qualidade de atendimento em call center técnico. Acompanhamento de indicadores (KPIs) e geração de relatórios de performance. Treinamento e desenvolvimento de equipes operacionais.",
+        "Atuei na ponte entre a operação e as áreas técnicas, com foco em qualidade e melhoria contínua.\n\n- Monitorei a qualidade do atendimento em call center técnico.\n- Acompanhei KPIs e produzi relatórios de performance.\n- Identifiquei oportunidades de melhoria em processos e experiência do cliente.\n- Apoiei o treinamento e o desenvolvimento de equipes operacionais.",
     },
     {
       company: "Autotrac",
@@ -118,7 +111,7 @@ export const DATA = {
       start: "Junho 2016",
       end: "Dezembro 2021",
       description:
-        "Análise e resolução de chamados técnicos de nível 2. Testes de sistemas, APIs e validação de funcionalidades. Interface com equipes de desenvolvimento e suporte.",
+        "Atuei na investigação de problemas e na validação de mudanças em produtos e sistemas.\n\n- Analisei e resolvi chamados técnicos de nível 2.\n- Executei testes de sistemas, APIs e novas funcionalidades.\n- Reproduzi cenários e organizei informações para as equipes de desenvolvimento.\n- Apoiei a melhoria contínua dos produtos a partir de problemas observados na operação.",
     },
     {
       company: "Autotrac",
@@ -130,7 +123,7 @@ export const DATA = {
       start: "Maio 2014",
       end: "Junho 2016",
       description:
-        "Atendimento técnico ao cliente, diagnóstico e resolução de problemas em sistemas, registro e acompanhamento de chamados.",
+        "Iniciei minha trajetória profissional no atendimento técnico a clientes.\n\n- Diagnostiquei e resolvi problemas em sistemas.\n- Atendi clientes por telefone, chat e e-mail.\n- Registrei e acompanhei chamados até a resolução.\n- Desenvolvi a visão de operação e de usuário que hoje aplico no trabalho com produtos.",
     },
   ],
   education: [
@@ -147,10 +140,10 @@ export const DATA = {
     {
       title: "AMAR Baby",
       href: "https://amar.felipev.dev",
-      dates: "2024 - Presente",
+      dates: "Projeto próprio",
       active: true,
       description:
-        "Aplicativo SaaS PWA de Rotina e Sono Infantil. Desenvolvimento completo end-to-end: ideação, UX, backend (Supabase) e deploy (Coolify). Foco em previsibilidade de sono e dashboards de dados.",
+        "Produto próprio desenvolvido end-to-end para apoiar famílias no acompanhamento da rotina e do sono infantil.\n\n- Modelei a proposta de valor, os fluxos e a experiência do usuário.\n- Construí a aplicação PWA, backend e banco com Supabase.\n- Implementei regras de negócio baseadas em janelas de sono.\n- Criei dashboards, gráficos e timeline para transformar registros em contexto útil.\n- Faço deploy e evoluo a infraestrutura com VPS e Coolify.",
       technologies: [
         "React",
         "Next.js",
@@ -180,12 +173,12 @@ export const DATA = {
       video: "",
     },
     {
-      title: "Automação e Chatbots com IA (RAG)",
+      title: "Chatbot interno com RAGFlow",
       href: "#",
-      dates: "2023 - Presente",
+      dates: "Homologação e uso interno",
       active: true,
       description:
-        "Desenvolvimento de soluções com LLMs, RAG e bases vetoriais (Qdrant). Integração com Flowise, n8n e APIs externas para automação de processos e suporte.",
+        "Evolução de uma solução interna de suporte pós-venda, ainda fora de produção.\n\n- Migrei o motor do chatbot para RAGFlow e preparei embeddings da documentação.\n- Atualizei e ajustei o frontend para consumir a solução.\n- Incluí monitoramento com Uptime Kuma e versionamento no GitHub da empresa.\n- Comuniquei a solução ao call center e à área de pós-vendas.\n- Propus um processo de manutenção periódica do conteúdo por produto.\n\n*O impacto quantitativo ainda não foi medido; não atribuo ao projeto redução de chamados ou aumento de precisão sem evidência.*",
       technologies: [
         "Python",
         "n8n",
@@ -194,6 +187,19 @@ export const DATA = {
         "OpenAI",
         "PostgreSQL",
       ],
+      links: [],
+      image: "",
+      images: [],
+      video: "",
+    },
+    {
+      title: "Produto de gestão de multas",
+      href: "#",
+      dates: "Pesquisa e especificação",
+      active: false,
+      description:
+        "Discovery de um produto para gestão de multas, com desenvolvimento ainda não iniciado.\n\n- Realizei pesquisa de campo e conversei com clientes interessados.\n- Investiguei o mercado e as oportunidades do produto.\n- Pesquisei APIs, avaliei alternativas técnicas e negociei condições com fornecedores.\n- Apresentei a solução para stakeholders e produzi a especificação funcional completa.\n\nO projeto aguarda priorização da equipe para entrar em desenvolvimento.",
+      technologies: ["Product Discovery", "Pesquisa de campo", "APIs", "Especificação funcional"],
       links: [],
       image: "",
       images: [],

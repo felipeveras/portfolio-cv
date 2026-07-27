@@ -24,7 +24,7 @@ export default function ContactSection() {
           Entre em Contato
         </h2>
         <p className="mx-auto max-w-lg text-muted-foreground text-balance">
-          Quer conversar? Basta me enviar uma mensagem{" "}
+          Quer conversar sobre produtos digitais, IA aplicada ou uma oportunidade? Envie uma mensagem{" "}
           <Link
             href={DATA.contact.social.X.url}
             target="_blank"

@@ -31,8 +31,12 @@ function LogoImage({ src, alt }: { src: string; alt: string }) {
 }
 
 export default function WorkSection() {
+  const initiallyOpen = DATA.work
+    .slice(0, 2)
+    .map((work, idx) => `${work.company}-${work.title}-${idx}`);
+
   return (
-    <Accordion type="single" collapsible className="w-full grid gap-6">
+    <Accordion type="multiple" defaultValue={initiallyOpen} className="w-full grid gap-6">
       {DATA.work.map((work, idx) => (
         <AccordionItem
           key={`${work.company}-${work.title}-${idx}`}

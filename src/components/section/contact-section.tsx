@@ -24,16 +24,22 @@ export default function ContactSection() {
           Entre em Contato
         </h2>
         <p className="mx-auto max-w-lg text-muted-foreground text-balance">
-          Quer conversar sobre produtos digitais, IA aplicada ou uma oportunidade? Envie uma mensagem{" "}
+          Quer conversar sobre produto, IA aplicada ou uma oportunidade? Fale comigo por{" "}
           <Link
-            href={DATA.contact.social.X.url}
+            href={DATA.contact.social.LinkedIn.url}
             target="_blank"
             rel="noopener noreferrer"
             className="text-blue-500 hover:underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-sm"
           >
-            direta no X (Twitter)
+            LinkedIn
           </Link>{" "}
-          e eu responderei assim que puder.
+          ou por{" "}
+          <Link
+            href={DATA.contact.social.email.url}
+            className="text-blue-500 hover:underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-sm"
+          >
+            e-mail
+          </Link>.
         </p>
       </div>
     </div>

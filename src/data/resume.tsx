@@ -12,9 +12,9 @@ export const DATA = {
   location: "Distrito Federal, Brasil",
   locationLink: "https://www.google.com/maps/place/Distrito+Federal",
   description:
-    "Analista de produtos que transforma problemas operacionais em produtos digitais, automações e experiências mais simples.",
+    "Analista de Produtos | IA e Automação | Produtos B2B | APIs, RAG e produtos orientados a dados",
   summary:
-    "Sou Analista de Produtos na Autotrac, trabalhando na evolução de produtos B2B para telemetria e gestão de frotas. Minha atuação combina **Product Discovery, priorização, roadmap, requisitos, UX e integração entre sistemas** para transformar necessidades de clientes e operação em entregas viáveis.\n\nTambém desenvolvo produtos próprios e soluções internas com **IA, LLMs, RAG, chatbots e automações**, conectando visão de produto, prototipação e execução técnica. Gosto de trabalhar com autonomia, metas claras e proximidade com as áreas que usam o produto no dia a dia.",
+    "Trabalho com produto há alguns anos, sempre muito próximo da operação e dos problemas reais do cliente. Hoje atuo na Autotrac, evoluindo produtos de telemetria e gestão de jornada. Meu foco está em resolver problemas que impactam a operação no dia a dia, seja melhorando fluxos, integrando sistemas ou simplificando a experiência do usuário.\n\nNa prática, meu trabalho envolve entender onde estão os gargalos com clientes e operação, priorizar backlog com base em impacto real, conectar áreas técnicas e de negócio e tirar soluções do papel, principalmente com APIs, automações e IA.\n\nTenho explorado IA aplicada a produto, incluindo **LLMs, RAG e automação**, principalmente em cenários de suporte e eficiência operacional. Paralelamente, desenvolvi o **AMAR Baby**, um SaaS de rotina e sono infantil que construí do zero, incluindo produto, tecnologia e deploy. Gosto de atuar onde produto e tecnologia se encontram, principalmente em contextos B2B e sistemas complexos.",
   avatarUrl: "/foto perfil.webp",
   skills: [
     { name: "Product Discovery", icon: null },
@@ -174,7 +174,7 @@ export const DATA = {
     },
     {
       title: "Chatbot interno com RAGFlow",
-      href: "#",
+      href: "",
       dates: "Homologação e uso interno",
       active: true,
       description:
@@ -194,7 +194,7 @@ export const DATA = {
     },
     {
       title: "Produto de gestão de multas",
-      href: "#",
+      href: "",
       dates: "Pesquisa e especificação",
       active: false,
       description:
@@ -216,18 +216,42 @@ export const DATA = {
       links: [],
     },
     {
-      title: "Impactos da IA em Produtos",
-      dates: "2024",
-      location: "Online",
-      description: "Especialização em como a IA transforma negócios e produtos digitais.",
+      title: "Agentes de IA: Como Configurar e Otimizar Resultados",
+      dates: "",
+      location: "",
+      description: "Certificação em configuração e otimização de agentes de IA.",
       image: "",
       links: [],
     },
     {
-      title: "Python for Data Science",
-      dates: "IBM",
-      location: "Online",
-      description: "Certificação profissional em Python aplicado a ciência de dados.",
+      title: "Produtividade e Gestão do Tempo",
+      dates: "",
+      location: "",
+      description: "Certificação em produtividade e gestão do tempo.",
+      image: "",
+      links: [],
+    },
+    {
+      title: "Privacidade e Proteção de Dados (LGPD)",
+      dates: "",
+      location: "",
+      description: "Certificação em privacidade e proteção de dados conforme a LGPD.",
+      image: "",
+      links: [],
+    },
+    {
+      title: "Construindo Agentes com OpenAI Agent Kit",
+      dates: "",
+      location: "",
+      description: "Certificação em construção de agentes com OpenAI Agent Kit.",
+      image: "",
+      links: [],
+    },
+    {
+      title: "Fundamentos de Produtos com IA & Agentes",
+      dates: "",
+      location: "",
+      description: "Certificação em fundamentos de produtos com inteligência artificial e agentes.",
       image: "",
       links: [],
     },
